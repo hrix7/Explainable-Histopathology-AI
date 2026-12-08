@@ -1,0 +1,217 @@
+{
+  "data_sha256": "939a68307e36a42fdd1263ed48f6f9c73fd32ad570b4a6f444e11b6c7f4d62b9",
+  "data_status": "original_synthetic_fixture_only",
+  "description": "Synthetic RGB cell-density classification with train-only centroids and block occlusion sensitivity. Not histological cancer detection, Grad-CAM or a causal explanation.",
+  "evaluation": {
+    "model": {
+      "centers": [
+        [
+          0.9918786256924851,
+          0.9895158356657059,
+          0.9864985685365101,
+          -0.992053025613727
+        ],
+        [
+          -0.9918786256924839,
+          -0.989515835665701,
+          -0.9864985685365151,
+          0.9920530256137268
+        ]
+      ],
+      "fit_split": "train",
+      "mean": [
+        0.6770969498910675,
+        0.5564304193899781,
+        0.7215459331880901,
+        0.27652391975308643
+      ],
+      "sd": [
+        0.0666954349169077,
+        0.06010309428563361,
+        0.03855154681881969,
+        0.12882080352728503
+      ]
+    },
+    "occlusion_example": [
+      {
+        "density_score_drop": 0.010416666666666657,
+        "size": 6,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "density_score_drop": 0.01215277777777779,
+        "size": 6,
+        "x": 6,
+        "y": 0
+      },
+      {
+        "density_score_drop": 0.0034722222222222376,
+        "size": 6,
+        "x": 12,
+        "y": 0
+      },
+      {
+        "density_score_drop": 0.0034722222222222376,
+        "size": 6,
+        "x": 18,
+        "y": 0
+      },
+      {
+        "density_score_drop": 0.0069444444444444475,
+        "size": 6,
+        "x": 0,
+        "y": 6
+      },
+      {
+        "density_score_drop": 0.01215277777777779,
+        "size": 6,
+        "x": 6,
+        "y": 6
+      },
+      {
+        "density_score_drop": 0.008680555555555552,
+        "size": 6,
+        "x": 12,
+        "y": 6
+      },
+      {
+        "density_score_drop": 0.008680555555555552,
+        "size": 6,
+        "x": 18,
+        "y": 6
+      },
+      {
+        "density_score_drop": 0.008680555555555552,
+        "size": 6,
+        "x": 0,
+        "y": 12
+      },
+      {
+        "density_score_drop": 0.01215277777777779,
+        "size": 6,
+        "x": 6,
+        "y": 12
+      },
+      {
+        "density_score_drop": 0.008680555555555552,
+        "size": 6,
+        "x": 12,
+        "y": 12
+      },
+      {
+        "density_score_drop": 0.008680555555555552,
+        "size": 6,
+        "x": 18,
+        "y": 12
+      },
+      {
+        "density_score_drop": 0.019097222222222238,
+        "size": 6,
+        "x": 0,
+        "y": 18
+      },
+      {
+        "density_score_drop": 0.0069444444444444475,
+        "size": 6,
+        "x": 6,
+        "y": 18
+      },
+      {
+        "density_score_drop": 0.010416666666666657,
+        "size": 6,
+        "x": 12,
+        "y": 18
+      },
+      {
+        "density_score_drop": 0.0069444444444444475,
+        "size": 6,
+        "x": 18,
+        "y": 18
+      }
+    ],
+    "test": {
+      "accuracy": 1.0,
+      "cohens_kappa": 1.0,
+      "confusion_rows_true": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "macro_f1_defined_classes": 1.0,
+      "per_class_f1": [
+        1.0,
+        1.0
+      ],
+      "predictions": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "quadratic_weighted_kappa": 1.0,
+      "support": 6
+    },
+    "validation": {
+      "accuracy": 1.0,
+      "cohens_kappa": 1.0,
+      "confusion_rows_true": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "macro_f1_defined_classes": 1.0,
+      "per_class_f1": [
+        1.0,
+        1.0
+      ],
+      "predictions": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "quadratic_weighted_kappa": 1.0,
+      "support": 6
+    }
+  },
+  "limitations": [
+    "No public biomedical dataset downloaded or trained on.",
+    "Generator labels are not clinical findings.",
+    "No clinical validity or benchmark comparison to real-data papers."
+  ],
+  "manifest_audit": {
+    "duplicate_payloads": 0,
+    "group_overlap": 0,
+    "groups": 15,
+    "records": 30,
+    "split_records": {
+      "test": 6,
+      "train": 18,
+      "validation": 6
+    }
+  },
+  "schema_version": 1,
+  "seed": 20261208,
+  "source_sha256": {
+    "config.json": "531fb1d5d9b790070c6ec907e90d13b7bbc654757a7b6a0ec139e1769fbdc428",
+    "pipeline.py": "f825aa2f6b37930ca9bf9711845558b2000d86a6d5fda2d1f93f4d56740b16ca",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/common.py": "81e82960e1d754abf05c9176bbb8ed3a42cb12d630901d82bf53adcaf91ced4c",
+    "src/method.py": "0ac83949b4a00b3b05f2e2a861663c54faa84c7661059d36a17b4680ce848b48"
+  }
+}
