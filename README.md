@@ -21,3 +21,6 @@ Daily GitHub Actions use read-only permissions and pinned actions to test and ve
 ## Next steps
 
 See DEVELOPMENT_BACKLOG.md. Real-data adapters, CNN/Transformer training, uncertainty and clinically meaningful evaluation require a verified release and suitable resources. No clinical use or diagnostic validity.
+
+## December 15 — Inference integrity
+Adapted the reviewed synthetic EEG prediction contract: validate model normalization/center shapes and numeric feature domains, reject nonrepresentable standardized features/distances, and compute Euclidean distance without overflowing squared intermediate values. Independent analytic center/tie, 1e200 magnitude, malformed-model and overflow fixtures added. Valid synthetic data and complete evaluation remain unchanged. No real disease inference or clinical validity. Next: release-specific dataset adapters after terms/checksum/grouping verification; review training numeric limits before broader model inputs.
